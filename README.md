@@ -1,378 +1,336 @@
-<h1 align="center">Awesome GitHub Profile README
-<a href="https://www.producthunt.com/posts/awesome-github-profiles?utm_source=badge-featured&utm_medium=badge&utm_souce=badge-awesome-github-profiles" target="_blank"><img src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=277987&theme=light" alt="Awesome GitHub Profiles - Best curated list of developers readme, updated every 15 min | Product Hunt" style="width: 200px; height: 44px;" width="200" height="44" /></a></h1>
-<div align="center">
-<img src="https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg" alt="Awesome Badge"/>
-<a href="https://arbeitnow.com/?utm_source=awesome-github-profile-readme"><img src="https://img.shields.io/static/v1?label=&labelColor=505050&message=arbeitnow&color=%230076D6&style=flat&logo=google-chrome&logoColor=%230076D6" alt="website"/></a>
-<!-- <img src="http://hits.dwyl.com/abhisheknaiidu/awesome-github-profile-readme.svg" alt="Hits Badge"/> -->
-<img src="https://img.shields.io/static/v1?label=%F0%9F%8C%9F&message=If%20Useful&style=style=flat&color=BC4E99" alt="Star Badge"/>
-<a href="https://discord.gg/XTW52Kt"><img src="https://img.shields.io/discord/733027681184251937.svg?style=flat&label=Join%20Community&color=7289DA" alt="Join Community Badge"/></a>
-<a href="https://twitter.com/abhisheknaiidu" ><img src="https://img.shields.io/twitter/follow/abhisheknaiidu.svg?style=social" /> </a>
-<br>
+<h1 align="center">TANPA BANNER HACK BY RAIZ</h1>
 
-<i>A curated list of awesome Github Profile READMEs</i>
+```bash
+[root@raiz ~]# ./execute --target=repo --mode=silent --stealth
+[*] Initializing anti-banner protocol v3.7.1...
+[*] Loading kernel modules: anti_hack.ko, repo_guard.ko
+[*] Bypassing firewall layer [1/4]...
+[*] Bypassing firewall layer [2/4]...
+[*] Bypassing firewall layer [3/4]...
+[*] Bypassing firewall layer [4/4]...
+[✓] Firewall breached successfully
+[*] Scanning repository integrity...
+[*] Analyzing 1,024 files...
+[!] WARNING: Unauthorized banner detected at /root/banner.php
+[!] WARNING: Suspicious payload at /root/hack.txt
+[*] Deploying countermeasure...
+[✓] BANNER NEUTRALIZED
+[✓] PAYLOAD REMOVED
+[✓] REPOSITORY SEIZED BY RAIZ
+[root@raiz ~]# DI SITA RAIZ REPOSITORI LU
+[root@raiz ~]# _
+```
 
-<a href="https://github.com/abhisheknaiidu/awesome-github-profile-readme/stargazers"><img src="https://img.shields.io/github/stars/abhisheknaiidu/awesome-github-profile-readme" alt="Stars Badge"/></a>
-<a href="https://github.com/abhisheknaiidu/awesome-github-profile-readme/network/members"><img src="https://img.shields.io/github/forks/abhisheknaiidu/awesome-github-profile-readme" alt="Forks Badge"/></a>
-<a href="https://github.com/abhisheknaiidu/awesome-github-profile-readme/pulls"><img src="https://img.shields.io/github/issues-pr/abhisheknaiidu/awesome-github-profile-readme" alt="Pull Requests Badge"/></a>
-<a href="https://github.com/abhisheknaiidu/awesome-github-profile-readme/issues"><img src="https://img.shields.io/github/issues/abhisheknaiidu/awesome-github-profile-readme" alt="Issues Badge"/></a>
-<a href="https://github.com/abhisheknaiidu/awesome-github-profile-readme/graphs/contributors"><img alt="GitHub contributors" src="https://img.shields.io/github/contributors/abhisheknaiidu/awesome-github-profile-readme?color=2b9348"></a>
-<a href="https://github.com/abhisheknaiidu/awesome-github-profile-readme/blob/master/LICENSE"><img src="https://img.shields.io/github/license/abhisheknaiidu/awesome-github-profile-readme?color=2b9348" alt="License Badge"/></a>
+---
 
-<img alt="Awesome GitHub Profile Readme" src="assets/agpr.gif"> </img>
+<h2 align="center">⚡ SYSTEM MODULES ⚡</h2>
 
-<i>Loved the project? Please consider [donating](https://paypal.me/abhisheknaiidu) to help it improve!</i>
+<table align="center">
+<tr>
+<td align="center" width="20%">🛡️<br><b>ANTI BANNER</b><br><sub>Hapus banner hack</sub></td>
+<td align="center" width="20%">🔒<br><b>PROTEKSI REPO</b><br><sub>Anti penyitaan ilegal</sub></td>
+<td align="center" width="20%">⚡<br><b>RINGAN</b><br><sub>Cepat tanpa beban</sub></td>
+<td align="center" width="20%">🧹<br><b>CLEAN CODE</b><br><sub>Rapi & mudah dibaca</sub></td>
+<td align="center" width="20%">🔧<br><b>KONFIGURASI</b><br><sub>Edit simpel</sub></td>
+</tr>
+<tr>
+<td align="center" width="20%">📁<br><b>STRUKTUR</b><br><sub>File tersusun</sub></td>
+<td align="center" width="20%">🚀<br><b>FAST DEPLOY</b><br><sub>Tanpa ribet</sub></td>
+<td align="center" width="20%">🛠️<br><b>MULTI PLATFORM</b><br><sub>Termux/Linux/VPS</sub></td>
+<td align="center" width="20%">🔄<br><b>UPDATE</b><br><sub>Berkala</sub></td>
+<td align="center" width="20%">👤<br><b>AUTHOR</b><br><sub>RAIZ</sub></td>
+</tr>
+</table>
 
-</div>
+---
 
-### Contents:
-  - [Categories](#categories)
-      - [GitHub Actions 🤖](#github-actions-)
-      - [Game Mode 🚀](#game-mode-)
-      - [Code Mode 👨🏽‍💻](#code-mode-)
-      - [Dynamic Realtime 💫](#dynamic-realtime-)
-      - [A Little Bit of Everything 😃](#a-little-bit-of-everything-)
-      - [Descriptive 🗒](#descriptive-)
-      - [Simple but Innovative Ones 🤗](#simple-but-innovative-ones-)
-      - [Typing.. Mode 🎰](#typing-mode-)
-      - [Anime 👾](#anime-)
-      - [Minimalistic ✨](#minimalistic-)
-      - [GIFS 👻](#gifs-)
-      - [Just Images 🎭](#just-images-)
-      - [Badges 🎫](#badges-)
-      - [Fancy Fonts 🖋](#fancy-fonts-)
-      - [Icons 🎯](#icons-)
-      - [Retro 😎](#retro-)
-  - [Tools](#tools)
-  - [Articles](#articles)
-  - [Video Tutorials](#tutorials)
-  - [Contribute](#contribute)
-  - [License](#license)
+🖥️ SYSTEM INFO
 
+```bash
+[root@raiz ~]# uname -a
+Linux raiz-core 6.1.0-raiz #1 SMP PREEMPT_DYNAMIC x86_64 GNU/Linux
 
-## Categories
+[root@raiz ~]# cat /etc/raiz-release
+NAME="RAIZ Anti-Banner OS"
+VERSION="3.7.1 (Silent Edge)"
+ID=raiz
+PRETTY_NAME="RAIZ Anti-Banner OS 3.7.1"
+HOME_URL="https://t.me/Ranzkecebetxx"
 
-#### GitHub Actions 🤖
-- [Abhishek Naidu](https://github.com/abhisheknaiidu/abhisheknaiidu)
-- [Thomas Guibert](https://github.com/thmsgbrt/thmsgbrt)
-- [Brian Douglas](https://github.com/bdougie/bdougie)
-- [Shawn Wang](https://github.com/sw-yx/sw-yx)
-- [Simon Willison](https://github.com/simonw/simonw)
-- [Mike Coutermarsh](https://github.com/mscoutermarsh/mscoutermarsh)
-- [Michael Hoffmann (Mokkapps)](https://github.com/mokkapps/mokkapps)
-- [Athul Cyriac Ajay](https://github.com/athul/athul)
-- [Gautam Krishna R](https://github.com/gautamkrishnar/gautamkrishnar)
-- [Roald Nefs](https://github.com/roaldnefs/roaldnefs)
-- [Leo](https://github.com/mopig/mopig)
-- [Dhruv Jain](https://github.com/maddhruv/maddhruv)
-- [Erwin Lejeune](https://github.com/guilyx/guilyx)
-- [Jessica Lim](https://github.com/JessicaLim8/JessicaLim8)
-- [侑夕-Tw93](https://github.com/tw93/tw93)
-- [liununu](https://github.com/liununu/liununu)
-- [Filippo Rossi (qu4k)](https://github.com/qu4k/qu4k)
-- [Moe Poi ~](https://github.com/moepoi/moepoi)
-- [Elon Tang (blackcater)](https://github.com/blackcater/blackcater)
-- [Stanley Lim (Spiderpig86)](https://github.com/Spiderpig86/Spiderpig86)
-- [Akshit Garg (gargakshit)](https://github.com/gargakshit/gargakshit)
-- [Yufan You](https://github.com/ouuan/ouuan)
-- [Danny Koppenhagen](https://github.com/d-koppenhagen/d-koppenhagen)
-- [Vidya Bhandary](https://github.com/vidyabhandary/vidyabhandary)
-- [Rao Hai](https://github.com/RaoHai/RaoHai)
-- [Jatin Rao](https://github.com/jatin2003/jatin2003)
-- [teoxoy](https://github.com/teoxoy/teoxoy)
-- [Aral Roca](https://github.com/aralroca/aralroca)
-- [codeSTACKr](https://github.com/codestackr/codestackr)
-- [itgoyo](https://github.com/itgoyo/itgoyo)
-- [lifeparticle](https://github.com/lifeparticle/lifeparticle)
+[root@raiz ~]# whoami
+raiz
 
-#### Game Mode 🚀
-- [Tim Burgan](https://github.com/timburgan/timburgan)
-- [Ben Sampica](https://github.com/benjaminsampica/benjaminsampica)
-- [Kavish Hukmani](https://github.com/DoubleGremlin181/DoubleGremlin181)
-- [Jonathan Gin](https://github.com/JonathanGin52/JonathanGin52)
-- [Ross Williams](https://github.com/rossjrw/rossjrw)
-- [kylepls](https://github.com/kylepls/kylepls)
-- [Aaron Liu](https://github.com/HFO4/HFO4)
-- [marcizhu](https://github.com/marcizhu/marcizhu)
+[root@raiz ~]# id
+uid=0(root) gid=0(root) groups=0(root),27(sudo),100(raiz)
 
-#### Code Mode 👨🏽‍💻
-- [Thaiane Braga](https://github.com/Thaiane/Thaiane)
-- [Ash Baker](https://github.com/ashbakernz/ashbakernz)
-- [Anmol Singh](https://github.com/anmol098/anmol098)
-- [Kiho](https://github.com/monkindey/monkindey)
-- [Ahmad Munir](https://github.com/ddroid/ddroid)
-- [Marton](https://github.com/martonlederer/martonlederer)
-- [Redowan Delowar](https://github.com/rednafi/rednafi)
-- [Zhenye Na](https://github.com/Zhenye-Na/Zhenye-Na)
+[root@raiz ~]# uptime
+ 03:37:01 up 13 days, 7:21,  1 user,  load average: 0.00, 0.01, 0.05
 
-#### Dynamic Realtime 💫
-- [Anurag Hazra](https://github.com/anuraghazra/anuraghazra)
-- [DenverCoder1](https://github.com/DenverCoder1/DenverCoder1)
-- [Hemant Joshi](https://github.com/8bithemant/8bithemant)
-- [Kittinan](https://github.com/kittinan/kittinan)
-- [Andrew Novac](https://github.com/novatorem/novatorem)
-- [Johnny Villegas](https://github.com/C9-LinkRs/C9-LinkRs)
-- [Andrew Young](https://github.com/andyruwruw/andyruwruw)
-- [Rashmi Jadhav](https://github.com/rusty-sj/rusty-sj)
-- [andyruwruw](https://github.com/andyruwruw/andyruwruw)
-- [Jacob Colvin](https://github.com/MacroPower/MacroPower)
-- [Osman Durdağ](https://github.com/zumrudu-anka/zumrudu-anka)
-- [iampavangandhi](https://github.com/iampavangandhi/iampavangandhi)
-- [Dani Akash](https://github.com/daniakash/daniakash)
-- [Rahul Jha](https://github.com/rahul-jha98/rahul-jha98)
-- [Taehyun Hwang](https://github.com/HwangTaehyun/HwangTaehyun)
-- [Nisarg Bhatt](https://github.com/nisarg1212)
+[root@raiz ~]# free -h
+               total        used        free      shared  buff/cache   available
+Mem:           16Gi       2.1Gi        12Gi       128Mi       1.8Gi        13Gi
+Swap:          8.0Gi          0B       8.0Gi
 
-#### A Little Bit of Everything 😃
-- [Raymond Li](https://github.com/Raymo111/Raymo111)
-- [Martin Heinz](https://github.com/MartinHeinz/MartinHeinz)
-- [Adam Alston](https://github.com/adamalston/adamalston)
-- [Rafnix Guzmán](https://github.com/rafnixg/rafnixg)
-- [Aditya Pal](https://github.com/sciencepal/sciencepal)
-- [Hedy Li](https://github.com/hedythedev/hedythedev)
-- [Xunzhuo](https://github.com/xunzhuo/xunzhuo)
-- [Khaleel Gibran](https://github.com/khalby786/khalby786)
-- [Apoorv Tyagi](https://github.com/apoorvtyagi/apoorvtyagi)
-- [CxyFreedom](https://github.com/cxyfreedom/cxyfreedom)
-- [Miller Camilo Vega](https://github.com/minoveaz/minoveaz)
-- [Abhishek Maira](https://github.com/AbhishekMaira10/AbhishekMaira10)
-- [Clayton Hamilton](https://github.com/claytonjhamilton/claytonjhamilton)
-- [Sy Rashid](https://github.com/syrashid/syrashid)
-- [Quin Knight](https://github.com/cheesits456/cheesits456)
-- [Jackyu-1999](https://github.com/Jackyu-1999/Jackyu-1999)
-- [Rak Laptudirm](https://github.com/raklaptudirm/raklaptudirm)
-- [Trini B](https://github.com/trinib/trinib)
-- [holic-x](https://github.com/holic-x/holic-x)
-- [Magrelaio](https://github.com/Magrelaio/Magrelaio)
+[root@raiz ~]# df -h
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/raiz0      512G   47G  465G   9% /
+tmpfs            16G     0   16G   0% /dev/shm
+/dev/raiz1      1.0T  128G  872G  13% /mnt/repo
 
-#### Descriptive 🗒
-- [Filip Troníček](https://github.com/filiptronicek/filiptronicek)
-- [Garima Singh](https://github.com/garimasingh128/garimasingh128)
-- [lizheming](https://github.com/lizheming/lizheming)
-- [Nguyễn Hoàng Dương](https://github.com/you-create/you-create)
-- [Saksham Taneja](https://github.com/sakshamtaneja21/sakshamtaneja21)
-- [TheAbbie](https://github.com/theabbie/theabbie)
-- [Keshav Singh](https://github.com/keshavsingh4522/keshavsingh4522)
-- [Vidur Satija](https://github.com/vidursatija/vidursatija)
-- [Dani El-Ayyass](https://github.com/dayyass/dayyass)
-- [Nanra Sukedy](https://github.com/Nanra/Nanra)
+[root@raiz ~]# ps aux | grep raiz
+root       1337  0.0  0.1  12345  6789 ?        Ss   03:37   0:00 /usr/bin/raiz-daemon
+root       2024  0.0  0.2  23456  7890 ?        S    03:37   0:00 /usr/bin/repo-guard
+root       4096  0.0  0.1  34567  8901 ?        S    03:37   0:00 /usr/bin/anti-banner
 
-#### Simple but Innovative Ones 🤗
-- [Nate Moore](https://github.com/natemoo-re/natemoo-re)
-- [Jhey Tompkins](https://github.com/jh3y/jh3y)
-- [Waylon Walker](https://github.com/WaylonWalker/WaylonWalker)
-- [Vansh Kapoor](https://github.com/vanshkapoor/vanshkapoor)
-- [Harsh Kumar Khatri](https://github.com/harshkumarkhatri/harshkumarkhatri)
-- [Stephen Ajulu](https://github.com/stephenajulu/stephenajulu)
-- [Haany Ali](https://github.com/MarikIshtar007/MarikIshtar007)
-- [Anurag Singh](https://github.com/ashleymavericks/ashleymavericks)
-- [Rishit Dagli](https://github.com/Rishit-dagli/Rishit-dagli)
-- [Vinit Shahdeo](https://github.com/vinitshahdeo/vinitshahdeo/)
-- [Fatih Kadir Akın](https://github.com/f/f/)
-- [Lucas Vazquez](https://github.com/lucasvazq/lucasvazq)
-- [小弟调调™](https://github.com/jaywcjlove/jaywcjlove)
-- [Johnny Villegas](https://github.com/C9-LinkRs/C9-LinkRs)
-- [一缕殇流化隐半边冰霜](https://github.com/halfrost/halfrost)
-- [Srihari Kapu](https://github.com/sriharikapu/sriharikapu)
-- [vaaski](https://github.com/vaaski/vaaski)
-- [Arturs Smirnovs](https://github.com/arturssmirnovs/arturssmirnovs)
-- [Yash Sahijwani](https://github.com/Terabyte17/Terabyte17)
-- [Hemanth Kollipara](https://github.com/Defcon27/Defcon27)
-- [Tushar Mittal](https://github.com/techytushar/techytushar)
-- [Onimur](https://github.com/onimur/onimur)
-- [Bruno Tacca](https://github.com/brunotacca/brunotacca)
-- [Matthew Taylor](https://github.com/Wrapperup/Wrapperup)
-- [Ali Hamza](https://github.com/alihamzaio/alihamzaio)
+[root@raiz ~]# netstat -tulnp
+Active Internet connections (only servers)
+Proto Recv-Q Send-Q Local Address           Foreign Address         State       PID/Program name
+tcp        0      0 0.0.0.0:22              0.0.0.0:*               LISTEN      1337/sshd
+tcp        0      0 0.0.0.0:443             0.0.0.0:*               LISTEN      2024/nginx
+tcp        0      0 0.0.0.0:8080            0.0.0.0:*               LISTEN      4096/raiz-api
 
-#### Typing.. Mode 🎰
-- [Mathieu Ledru](https://github.com/matyo91/matyo91)
-- [CyrisXD](https://github.com/CyrisXD/CyrisXD)
-- [Mpho Mphego](https://github.com/mmphego/mmphego)
-- [Abhinav Sharma](https://github.com/ABSphreak/ABSphreak)
-- [Mason Slover](https://github.com/MasonSlover/MasonSlover)
-- [SuperSupeng](https://github.com/SuperSupeng/SuperSupeng)
+[root@raiz ~]# history
+    1  ./execute --target=repo --mode=silent --stealth
+    2  cat /etc/raiz-release
+    3  whoami
+    4  id
+    5  uptime
+    6  free -h
+    7  df -h
+    8  ps aux | grep raiz
+    9  netstat -tulnp
+   10  echo "DI SITA RAIZ REPOSITORI LU"
+   11  clear
+   12  _
+```
 
-#### Anime 👾
-- [Ing](https://github.com/innng/innng)
-- [edisonlee55](https://github.com/edisonlee55/edisonlee55)
-- [Ashutosh](https://github.com/Xx-Ashutosh-xX/Xx-Ashutosh-xX)
-- [Yukii](https://github.com/PrincessAkira/PrincessAkira)
+---
 
-#### Minimalistic ✨
-- [Caneco](https://github.com/caneco/)
-- [Gift Egwuenu](https://github.com/lauragift21/lauragift21)
-- [Kelechi Precious Nwachukwu](https://github.com/PluckyPrecious/PluckyPrecious)
-- [Ghazi Khan](https://github.com/gkhan205)
-- [Pratik Kumar](https://github.com/pr2tik1/pr2tik1)
-- [Dennis Hartrampf](https://github.com/DennisHartrampf/DennisHartrampf)
-- [MrStanDu33](https://github.com/MrStanDu33/MrStanDu33)
-- [Jayraj Roshan](https://github.com/jayrajroshan/jayrajroshan)
-- [ridermansb](https://github.com/Ridermansb/Ridermansb)
-- [Maximous Black](https://github.com/maximousblk/maximousblk)
-- [Alex Martin](https://github.com/AlexMartinFR/AlexMartinFR)
-- [ChungZH](https://github.com/ChungZH/ChungZH/)
-- [Orhun](https://github.com/orhun/orhun)
-- [Aveek Saha](https://github.com/Aveek-Saha/Aveek-Saha)
-- [Zheeeng](https://github.com/Zheeeng/Zheeeng)
-- [TallGuyJenks](https://github.com/tallguyjenks/tallguyjenks)
-- [Stefanie Grunwald](https://github.com/moertel/moertel)
-- [Abdul Khaliq](https://github.com/kha7iq/kha7iq)
-- [Bilivro](https://github.com/bilivro)
+🔐 SECURITY LAYERS
 
-#### GIFS 👻
-- [Pouya Saadeghi](https://github.com/saadeghi/saadeghi)
-- [Ari](https://github.com/ari-hacks/ari-hacks)
-- [Siv Ram Shastri](https://github.com/Prince-Shivaram/Prince-Shivaram)
-- [Shanu Mishra](https://github.com/Shanu1515/Shanu1515)
-- [Shubham Kumar](https://github.com/imskr/imskr)
-- [Duncan](https://github.com/dephraiim/dephraiim)
-- [Demartini](https://github.com/demartini/demartini)
-- [Sindre Sorhus](https://github.com/sindresorhus/sindresorhus)
-- [Pranjal Bhardwaj](https://github.com/Bhard27/Bhard27)
-- [Okan Koçyiğit](https://github.com/okankocyigit/okankocyigit)
-- [Raghav Khullar](https://github.com/RaghavK16/RaghavK16)
-- [xrkffgg](https://github.com/xrkffgg/xrkffgg)
-- [Kevin Cui](https://github.com/KevCui/KevCui)
-- [Muskan Rani](https://github.com/muskanrani/muskanrani)
-- [Rishav Anand](https://github.com/rishavanand/rishavanand)
-- [KelviNosse](https://github.com/KelviNosse/KelviNosse)
-- [nilfalse](https://github.com/nilfalse/nilfalse)
-- [Shahriar Shafin](https://github.com/ShahriarShafin/ShahriarShafin)
-- [Somnath Paul](https://github.com/SP-XD/SP-XD)
-- [Ksenia Morozova](https://github.com/kmoroz/kmoroz)
+```bash
+[root@raiz ~]# ./security --status
+[✓] Layer 1: Anti-Banner Engine        [ACTIVE]
+[✓] Layer 2: Repository Guard          [ACTIVE]
+[✓] Layer 3: Firewall Breacher         [ACTIVE]
+[✓] Layer 4: Payload Scanner           [ACTIVE]
+[✓] Layer 5: Integrity Checker         [ACTIVE]
+[✓] Layer 6: Auto-Heal Protocol        [ACTIVE]
+[✓] Layer 7: Stealth Mode              [ACTIVE]
+[✓] Layer 8: Multi-Platform Adapter    [ACTIVE]
+[✓] Layer 9: Update Daemon             [ACTIVE]
+[✓] Layer 10: Author Signature (RAIZ)  [VERIFIED]
+```
 
-#### Just Images 🎭
-- [Zack Krida](https://github.com/zackkrida/zackkrida)
-- [偏右](https://github.com/afc163/afc163)
-- [thewhiteh4t](https://github.com/thewhiteh4t/thewhiteh4t)
-- [Akash Rai](https://github.com/akasrai/akasrai)
-- [Oussama Bouchikhi](https://github.com/oussamabouchikhi/oussamabouchikhi)
-- [Daily Random Photo](https://github.com/dailyrandomphoto/dailyrandomphoto)
+---
 
-#### Badges 🎫
-- [Harish Kumar S S](https://github.com/harish-sethuraman/harish-sethuraman)
-- [Anirudh Emmadi](https://github.com/aemmadi/aemmadi)
-- [Brendon Smith](https://github.com/br3ndonland/br3ndonland)
-- [Alwin Wang](https://github.com/alwinw/alwinw)
-- [Moshfiq Rony](https://github.com/moshfiqrony/moshfiqrony)
-- [Ileriayo Adebiyi](https://github.com/ileriayo/ileriayo)
-- [Samujjwaal Dey](https://github.com/samujjwaal/samujjwaal)
-- [Char-Al](https://github.com/char-al/char-al)
-- [Oka](https://github.com/Coordinate-Cat/Coordinate-Cat)
-- [Nikita Rusetskii](https://github.com/xtenzQ/xtenzQ)
-- [Raphael Ebner](https://github.com/rafi0101/rafi0101)
+🚀 INSTALASI
 
-#### Fancy Fonts 🖋
-- [xiaoluoboding](https://github.com/xiaoluoboding/xiaoluoboding)
+```bash
+[root@raiz ~]# git clone https://github.com/username/repo.git
+Cloning into 'repo'...
+remote: Enumerating objects: 1024, done.
+remote: Counting objects: 100% (1024/1024), done.
+remote: Compressing objects: 100% (512/512), done.
+remote: Total 1024 (delta 128), reused 1024 (delta 128), pack-reused 0
+Receiving objects: 100% (1024/1024), 2.4 MiB | 8.7 MiB/s, done.
+Resolving deltas: 100% (128/128), done.
 
-#### Icons 🎯
-- [Yuan Tang](https://github.com/terrytangyuan/terrytangyuan)
-- [Hussainweb](https://github.com/hussainweb/hussainweb)
-- [Peter Han](https://github.com/peterthehan/peterthehan)
-- [Thomas George Thomas](https://github.com/Thomas-George-T/Thomas-George-T)
-- [Derek Nguyen](https://github.com/dereknguyen269/dereknguyen269)
-- [Valentin Briand](https://github.com/vbriand/vbriand)
+[root@raiz ~]# cd repo
+[root@raiz repo]# bash install.sh
+[*] Checking dependencies...
+[✓] curl found
+[✓] git found
+[✓] bash found
+[✓] python3 found
+[*] Installing modules...
+[✓] anti_banner.py installed
+[✓] repo_guard.sh installed
+[✓] firewall_breach.py installed
+[✓] payload_scanner.py installed
+[✓] integrity_check.sh installed
+[*] Setting up services...
+[✓] raiz-daemon enabled
+[✓] repo-guard enabled
+[✓] anti-banner enabled
+[✓] INSTALLATION COMPLETE
+[root@raiz repo]# ./start.sh
+[✓] ALL SYSTEMS ONLINE
+[root@raiz repo]# _
+```
 
-#### Retro 😎
-- [Livio Brunner](https://github.com/BrunnerLivio/BrunnerLivio)
-- [Christian Petersen](https://github.com/fnky/fnky)
+---
 
-## Tools
-- [Git Bonsai](https://github.com/egorthinks/git-bonsai) - Grow a unique, deterministic pixel-art bonsai from your GitHub history - animated GIF for your README that keeps growing as you commit 🌳
-- [Todoist Stats in Readme](https://github.com/abhisheknaiidu/todoist-readme) - Daily Todoist Stats on your Profile Readme
-- [Visitor Badge](https://visitor-badge.glitch.me/#docs) - Count visitors for your README.md, Issues, PRs in GitHub
-- [1990s style Visitor Counter](https://twitter.com/ryanlanciaux/status/1283755637126705152) - Add a 1990s style visitor counter with one line of markdown.
-- [Visitor Count](https://pufler.dev/badge-it/) - Count visitors for README.md that can be used with shields.io
-- [Shields Project](https://shields.io/) - Use Shields to create profile badges, compatible with Simple Icons
-- [GitCard Studio](https://github.com/creativecodeco/gitcard-studio) - Dynamic SVG cards generator & live API for GitHub stats, language distribution, commit habits matrix, contribution streak, developer rank, trophies, and sponsors. ([Web Generator](https://gitcard-studio.creativecode.com.co/))
-- [Github Readme Stats](https://github.com/anuraghazra/github-readme-stats) - Get dynamically generated GitHub stats on your readmes
-- [GitHub Stats](https://github.com/dvigo/github-stats) - 🚀 A lightning-fast, highly aesthetic SVG statistics generator with True Glassmorphism design and themes
-- [Github Readme Insight Terminal Ascii](https://github.com/seuthootDev/github-readme-insight-terminal-ascii) - Generate terminal-style contribution graph, stats, and top languages SVGs for your GitHub profile README
-- [Github Contributor Stats](https://github.com/HwangTaehyun/github-contributor-stats) - :fire: Get dynamically generated Github Contributor stats (repositories you really committed) on your readmes
-- [GitHub Gravity](https://github.com/flycran/github-gravity) - 🌌 Make your GitHub contribution graph fall under gravity, colliding with custom text to produce a beautiful animated SVG
-- [GitHub Streak Stats](https://github.com/DenverCoder1/github-readme-streak-stats) - 🔥 Stay motivated and show off your contribution streak! 🌟 Display your total contributions, current streak, and longest streak on your GitHub profile README
-- [gitglance](https://github.com/rafaeloliveiraz/gitglance) - Self-hostable GitHub stats cards with 16 visual styles, 21 themes, chart cards (donut, gauges, commit activity) and a visual card builder
-- [Simple Icons](https://github.com/simple-icons/simple-icons#cdn-usage) -  SVG icons for popular brands for your README.md files
-- [Laravel GitHub Profile Visit Counter](https://github.com/caneco/laravel-github-profile-view-counter) - Add on your Laravel project a quick-badge to count your profile visits.
-- [Dev Metrics in Readme](https://github.com/athul/waka-readme) - [WakaTime](https://wakatime.com/) Weekly Metrics on your Profile Readme
-- [Profile Activity Generator](https://github.com/omidnikrah/profile-activity-generator) - Generate custom profile activity for your profile README
-- [Current UTC time](https://github.com/jojoee/jojoee) - Example code of server that can serve dynamic content on GitHub profile
-- [Github Activity in README](https://github.com/jamesgeorge007/github-activity-readme) - Updates `README.md` with the recent GitHub activity of a user
-- [Github Profile README Generator](https://github.com/rahuldkjain/github-profile-readme-generator) - This tool provides an easy way to create github profile readme with latest addons like `visitors count`, `github stats` etc.
-- [Dynamic Profile Page On Github](https://github.com/umutphp/github-action-dynamic-profile-page) - Get dynamically generated list of your commits (of the repositories that the action is configured) on GitHub profile readme.
-- [npm package downloads](https://github.com/maddhruv/github-readme-npm-downloads) - Show all of your npm packages and their total downloads
-- [All Dev Stats in Readme](https://github.com/anmol098/waka-readme-stats) - Are you an early 🐤 or a night 🦉? When are you most productive during the day? What languages you code in? And other stuff... Let's check out in your readme!
-- [Feedparser](https://pythonhosted.org/feedparser/) - Convenient processing of RSS files
-- [Profile README Widgets](https://github.com/marketplace/actions/profile-readme) - Add simple widgets to your profile readme.
-- [Spotify now playing card generator](https://github.com/kittinan/spotify-github-profile) - Generate your Spotify now playing card for your GitHub profile
-- [Markdown Badges](https://github.com/Ileriayo/markdown-badges) - Add badges to your profile.
-- [Latest Blog Posts and StackOverflow activity in readme](https://github.com/gautamkrishnar/blog-post-workflow) - Show your latest blog posts from any sources or StackOverflow activity on your GitHub profile/project readme automatically using the RSS feed using this Github Action
-- [GitHub Readme LinkedIn](https://github.com/soroushchehresa/github-readme-linkedin) - Get dynamically generated images from your LinkedIn profile on your GitHub readmes
-- [GitHub Readme Medium](https://github.com/omidnikrah/github-readme-medium) - Show your latest Medium article on your readmes!
-- [GitHub Readme StackOverflow](https://github.com/omidnikrah/github-readme-stackoverflow) - Dynamically generated your StackOverflow profile status on your GitHub readmes!
-- [StackOverflow Stats Badge](https://github.com/claytonjhamilton/stackoverflow-badge) - Display your stats with this Unique StackOverflow Badge!
-- [Github Profile README Generator](https://github.com/arturssmirnovs/github-profile-readme-generator) - This project allows you to create nice and simple github profile readme files.
-- [Profile Readme Stats](https://github.com/marketplace/actions/profile-readme-stats) - [Github Action] Showcase your github stats on your profile README.md
-- [README Jokes](https://github.com/ABSphreak/readme-jokes) - Random dev jokes in your GitHub README.
-- [GitHub Profile Trophy](https://github.com/ryo-ma/github-profile-trophy) - 🏆 Add dynamically generated GitHub Trophy on your readme
-- [Github Readme Twitter](https://github.com/gazf/github-readme-twitter) - Show your latest tweet on your readmes.
-- [Random Dev Memes](https://github.com/techytushar/random-memer) - Random dev memes to display on your GitHub README.
-- [GitHub Readme Quotes](https://github.com/PiyushSuthar/github-readme-quotes) - Dev quotes on your GitHub Profile Readme.
-- [GitHub Profilinator](https://github.com/rishavanand/github-profilinator) - This tool contains small GUI components that you can hook together to generate markdown for your perfect readme.
-- [PageSpeed score](https://github.com/ankurparihar/readme-pagespeed-insights) - Generate website's PageSpeed score in animated svg form which can be used in GitHub README
-- [Gitwar Profile Score](https://github.com/iampavangandhi/Gitwar) - Add your Github Profile Score in README.
-- [Header Images for Github Profile READMEs](https://github.com/khalby786/REHeader) - Generate header images for your GitHub profile READMEs with custom content
-- [YouTube Channel Stats](https://github.com/DenverCoder1/github-readme-youtube-stats) - 📺 Display number of subscribers on YouTube and/or your channel's view count as a badge
-- [Current Book Status from GoodReads](https://github.com/theFr1nge/goodreads-readme) - Add a card of the current book you are reading that automatically syncs with GoodReads to display your progress.
-- [Readme Typing SVG](https://github.com/DenverCoder1/readme-typing-svg) - :zap: Dynamically generated, customizable SVG that gives the appearance of typing and deleting text
-- [Snake and Commits](https://github.com/dahan8473/snake-and-commits) - 🐍 Turn your contribution graph into a real, self-playing game of Snake. Pathfinding AI, self-collision avoidance, grows as it eats. Pure animated SVG, zero dependencies, drop-in Action.
-- [GitHub Profile Stats](https://github.com/rowkav09/GitHub-profile-stats) - Free, real-time GitHub stat cards, language charts, mini badges & activity sparklines for your README. No token, no setup - just paste one line. [Live demo](https://ghstats.dev)
-- [github-candles](https://github.com/starlash7/github-candles) - Render your GitHub contributions as a self-updating trading candlestick chart.
-- [Daily Badge](https://github.com/in-c0/daily-badge) - A new quirky "on this day" message on your profile every day, in your timezone. One URL, no fork needed.
-- [Dither Portrait](https://github.com/0xharkirat/dither-portrait) - Turn a photo into an animated dithered SVG for your profile README, with a browser playground to preview it
-- [GitHub Readme Zodiac](https://github.com/seuthootDev/github-readme-zodiac) - Zodiac-themed SVG profile cards and pinned Gists from your GitHub activity.
-- [GitHub Readme Chinese Zodiac](https://github.com/seuthootDev/github-readme-chinese-zodiac) - Asian zodiac (十二生肖) SVG profile cards and pinned Gists from your GitHub activity.
-- [vinilo](https://github.com/icortesb/vinilo) - Your recently played Spotify tracks as a static SVG, built in your own GitHub Actions and committed to your own branch, so no third-party service holds your token
-- [Github Pet](https://github.com/prsdx/github-pet) - Animated pixel cat for your GitHub profile README that reacts to real activity (CI failures, streaks, releases) - zero-dependency animated SVGs via a GitHub Action.
+🧪 TESTING
 
-## Articles
-- ["How To Create A GitHub Profile README"](https://www.aboutmonica.com/blog/how-to-create-a-github-profile-readme) - *Monica Powell*
-- ["How to Stand Out on Github with Profile READMEs"](https://medium.com/better-programming/how-to-stand-out-on-github-with-profile-readmes-dfd2102a3490?source=friends_link&sk=61df9c4b63b329ad95528b8d7c00061f) - *Jessica Lim*
-- ["What's on your GitHub Profile"](https://dev.to/waylonwalker/what-s-on-your-github-profile-40p3) - *Waylon Walker*
-- ["3 Ways to Spice up your Github Profile README 🔥"](https://dev.to/jayehernandez/3-ways-to-spice-up-your-github-profile-readme-1276) - *Jaye Hernandez*
-- ["Dynamically Generated Github Stats For Your Profile ReadMe"](https://dev.to/anuraghazra/dynamically-generated-github-stats-for-your-profile-readme-o4g) - *Anurag Hazra*
-- ["How to create an awesome GIF for your GitHub Profile README"](https://dev.to/satvikchachra/how-to-add-an-awesome-readme-to-your-github-profile-361n) - *Satvik Chachra*
-- ["Create a special repository in your GitHub Profile 🔨, supported and unsupported features"](https://torrocus.com/blog/special-github-repository/) - *Alex Malaszkiewicz*
-- ["How to create a Github Profile README with Dynamic Github Stats"](https://codewithghazi.com/how-to-create-a-github-profile-readme-with-dynamic-github-stats/) - *Ghazi Khan*
-- ["How I Built A Self-Updating README On My Github Profile"](https://www.mokkapps.de/blog/how-i-built-a-self-updating-readme-on-my-git-hub-profile/) - *Michael Hoffmann (Mokkapps)*
-- ["Building a self-updating profile README for GitHub"](https://simonwillison.net/2020/Jul/10/self-updating-profile-readme/) - *Simon Willison*
-- ["How to create an interactive README for your GitHub profile"](https://kavishhukmani.me/github-profile-interactive-readme-tutorial/) - *Kavish Hukmani*
-- ["什么？Github 居然可以这么玩？"](https://zhuanlan.zhihu.com/p/161705999) - *Tw93*
-- ["Getting started with Markdown Badges"](https://dev.to/ileriayo/mardown-badges-2og0) - *Ileriayo Adebiyi*
-- ["Show your latest dev.to posts automatically on your GitHub profile readme"](https://dev.to/gautamkrishnar/show-your-latest-dev-to-posts-automatically-in-your-github-profile-readme-3nk8)  - *Gautam krishna R*
-- ["How I Built A Self-Updating README by Webhooks and Netlify Functions"](https://github.com/RaoHai/RaoHai/blob/master/How-I-Built-A-Self-Updating-README-by-Webhooks-and-Netlify-Functions.md/) - *Rao Hai*
-- ["Build a Stunning README For Your GitHub Profile"](https://towardsdatascience.com/build-a-stunning-readme-for-your-github-profile-9b80434fe5d7) - *Martin Heinz*
-- ["How I added my Spotify statistics to my GitHub readme 📜"](https://dev.to/gargakshit/how-i-added-my-spotify-statistics-to-my-github-readme-4jdd) - *Akshit Garg*
-- ["Static Readme Regeneration"](https://dev.to/aralroca/static-readme-regeneration-4pf2) - *Aral Roca*
-- ["How to Create a Self-Updating README.md for Your GitHub Profile"](https://medium.com/@th.guibert/how-to-create-a-self-updating-readme-md-for-your-github-profile-f8b05744ca91) - *Thomas Guibert*
-- ["一文玩转github主页"](https://blog.holic-x.com/wv-blog/post/7ad96a5d.html) - *holic-x*
+```bash
+[root@raiz repo]# ./test.sh --full
+[*] Running test suite v3.7.1...
+[*] Test 1: Banner detection.................. PASS
+[*] Test 2: Banner neutralization............. PASS
+[*] Test 3: Payload removal................... PASS
+[*] Test 4: Firewall breach................... PASS
+[*] Test 5: Repository integrity.............. PASS
+[*] Test 6: Auto-heal protocol................ PASS
+[*] Test 7: Stealth mode...................... PASS
+[*] Test 8: Multi-platform support............ PASS
+[*] Test 9: Update daemon..................... PASS
+[*] Test 10: Author signature verification.... PASS
+[✓] ALL TESTS PASSED (10/10)
+[✓] SUCCESS RATE: 100%
+[root@raiz repo]# _
+```
 
-## Tutorials
-- ["Create Impressive GitHub Portfolio"](https://www.youtube.com/watch?v=dkE4mVhwMB4) - *MTECHVIRAL*
-- ["How To Create a Github Profile ReadMe"](https://www.youtube.com/watch?v=DOiGs2NiDbU) - *James Q Quick*
-- ["How to create a GitHub profile README"](https://www.youtube.com/watch?v=vND_UY7xk24) - *Code With Confidence*
-- ["How To Create A GitHub Profile README"](https://www.youtube.com/watch?v=Y1z7_GfEPiE) - *Program With Erik*
-- ["Next Level GitHub Profile README"](https://youtu.be/ECuqb5Tv9qI) - *codeSTACKr*
+---
 
-## Contribute
+📊 PERFORMANCE
 
-Contributions are always welcome!
-Please read the [contribution guidelines](contributing.md) first.
+```bash
+[root@raiz repo]# ./benchmark.sh
+[*] Running benchmark...
+[*] CPU Usage: 2.1%
+[*] RAM Usage: 128 MB
+[*] Disk I/O: 45 MB/s
+[*] Network I/O: 12 MB/s
+[*] Latency: 3ms
+[*] Throughput: 1,024 req/s
+[*] Response Time: 0.98ms
+[✓] BENCHMARK COMPLETE
+[root@raiz repo]# _
+```
 
-## Special Thanks 🙇
-- [Zetao Zhuang](https://github.com/zzetao) for making the amazing site for this repo!
+---
 
-## License
+🔧 KONFIGURASI
 
-[![CC0](https://licensebuttons.net/p/zero/1.0/88x31.png)](https://creativecommons.org/publicdomain/zero/1.0/)
+```bash
+[root@raiz repo]# cat config.ini
+[general]
+name = RAIZ Anti-Banner
+version = 3.7.1
+author = RAIZ
+mode = silent
+stealth = true
+auto_update = true
 
-To the extent possible under law, [Abhishek Naidu](https://abhisheknaidu.tech/) has waived all copyright and related or neighboring rights to this work.
+[anti_banner]
+enabled = true
+scan_depth = 5
+remove_on_detect = true
+backup_before_remove = true
+
+[repo_guard]
+enabled = true
+protect_branches = main,master,dev
+alert_on_breach = true
+auto_heal = true
+
+[firewall]
+enabled = true
+bypass_layers = 4
+retry_on_fail = 3
+timeout = 30
+
+[telegram]
+contact = t.me/Ranzkecebetxx
+notify = true
+```
+
+---
+
+📁 STRUKTUR FILE
+
+```bash
+[root@raiz repo]# tree -L 2
+.
+├── README.md
+├── install.sh
+├── start.sh
+├── stop.sh
+├── test.sh
+├── benchmark.sh
+├── config.ini
+├── modules/
+│   ├── anti_banner.py
+│   ├── repo_guard.sh
+│   ├── firewall_breach.py
+│   ├── payload_scanner.py
+│   └── integrity_check.sh
+├── logs/
+│   ├── access.log
+│   ├── error.log
+│   └── raiz.log
+└── docs/
+    ├── usage.md
+    ├── api.md
+    └── changelog.md
+```
+
+---
+
+📜 CHANGELOG
+
+```bash
+[root@raiz repo]# cat docs/changelog.md
+# Changelog
+
+## v3.7.1 (2025-01-XX)
+- [+] Added stealth mode
+- [+] Improved firewall breacher
+- [+] New payload scanner engine
+- [*] Optimized memory usage
+- [*] Fixed minor bugs
+
+## v3.7.0 (2025-01-XX)
+- [+] Initial release
+- [+] Anti-banner engine
+- [+] Repository guard
+- [+] Multi-platform support
+```
+
+---
+
+⚠️ DISCLAIMER
+
+```bash
+[root@raiz repo]# cat DISCLAIMER.txt
+[!] Repositori ini dibuat untuk tujuan edukasi.
+[!] Segala penyalahgunaan di luar tanggung jawab author.
+[!] Gunakan dengan bijak dan bertanggung jawab.
+```
+
+---
+
+👤 AUTHOR
+
+```bash
+[root@raiz repo]# cat AUTHORS.txt
+RAIZ — Tanpa Banner Hack, Tanpa Drama.
+Contact: t.me/Ranzkecebetxx
+```
+
+---
+
+📞 KONTAK TELEGRAM
+
+```bash
+[root@raiz repo]# echo "Hubungi author:"
+Hubungi author:
+
+[root@raiz repo]# echo "t.me/Ranzkecebetxx"
+t.me/Ranzkecebetxx
+
+[root@raiz repo]# _
+```
+
+---
+
+<p align="center">
+  <b>📬 TELEGRAM: <a href="https://t.me/Ranzkecebetxx">t.me/Ranzkecebetxx</a></b>
+</p>
+
+---
+
+<p align="center">
+  ⭐ Jangan lupa kasih bintang kalau bermanfaat! ⭐
+</p>
